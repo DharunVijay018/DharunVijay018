@@ -47,7 +47,7 @@ Here are some of the projects I've built. Feel free to explore the code or view 
 > A personal portfolio website designed to showcase my skills, projects, and resume in a clean, responsive layout.
 
 *   💻 **Source Code:** [DharunVijay018/portfolio](https://github.com/DharunVijay018/portfolio)
-*   🔗 **Live Demo:** [View Live Deployment](https://DharunVijay018.github.io/portfolio)
+*   🔗 **Live Demo:** [View Live Deployment](https://dharunvijay018.github.io/Dharun-Vijay-Portfolio/)
 *   ⚙️ **Tech Stack:** HTML5, CSS3, JavaScript
 
 #### 📁 2. Checkmate (Checklist App)
